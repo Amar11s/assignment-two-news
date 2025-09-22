@@ -1,4 +1,3 @@
-// src/types/news.ts
 export interface Article {
   source: {
     id: string | null;
